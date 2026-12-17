@@ -1,4 +1,5 @@
 <!doctype html>
+
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -32,6 +33,7 @@ html.alimr-link-mode .alimr-topbar,html.alimr-link-mode #editor,html.alimr-link-
 @media(max-width:720px){.nav.alimr-topbar{position:relative;padding:12px 16px}.alimr-topbar .nav-inner{gap:10px}.alimr-nav-actions{width:100%;gap:5px}.alimr-nav-actions button{flex:1;min-width:105px;font-size:12px;padding:8px 6px}.sheet,.archive,.cloud-panel,.signer-view{width:calc(100% - 18px);margin:12px auto;padding:16px;border-radius:10px}.grid{grid-template-columns:1fr;gap:13px;padding:14px}.ministry{font-size:11px}.logo{width:76px;height:76px}.logo-holder{min-width:86px}.logo-label{font-size:9px;max-width:100px}.sheet h1{margin:18px 0 6px}.status{margin-bottom:16px}.sheet h2{margin-top:20px;font-size:15px}.recommendations-table{min-width:570px}.members-table{min-width:470px}td,th{padding:7px 6px}.signatures{grid-template-columns:1fr;gap:10px}.sheet>.actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.sheet>.actions button,.sheet>.actions label{width:100%;min-height:44px}#cloudPanel{padding:18px}.shared-preview{width:100%;padding:12px;margin:10px 0}.signer-view #signerMembers .cloud-panel{padding:14px}}
 @media print{@page{size:A4 portrait;margin:12mm}html,body{display:block!important;background:#fff!important;color:#192b38!important;font-size:10pt;line-height:1.45}.alimr-topbar,#cloudPanel,#archive,#alimrLogin,.modal,.actions,.status,.note,.logo-label,.sig-button,.signer-section-title,.signer-row{display:none!important}body.alimr-print-ready>*:not(#alimrPrintDocument){display:none!important}body.alimr-print-ready>#alimrPrintDocument{display:block!important}#alimrPrintDocument{width:100%;margin:0;padding:0}#alimrPrintDocument .sheet,.sheet,.shared-preview{width:100%;max-width:none;margin:0!important;padding:0!important;box-shadow:none!important;border:0!important;border-radius:0}.sheet header{padding:0 0 5mm;border-bottom:1.3pt solid #23465f;margin-bottom:4mm;gap:4mm}.ministry{font-size:10pt;line-height:1.5}.logo{width:27mm;height:22mm}.logo-holder{min-width:27mm;background:none!important;border:0!important}.sheet h1{font-size:18pt;margin:4mm 0}.grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:2mm 5mm;padding:0;background:none;border:0}.grid>div{break-inside:avoid}.grid label{font-size:9.5pt;margin:0 0 .5mm}.sheet h2{font-size:12pt;border:0;border-inline-start:2.5pt solid #b08a42;padding:1.5mm 2mm;margin:4mm 0 2mm;background:#edf1f4!important;break-after:avoid}.table-wrap{overflow:visible;border:0;border-radius:0;max-width:100%}table{width:100%;min-width:0!important;font-size:9.5pt;table-layout:fixed;border-collapse:collapse}thead{display:table-header-group}th,td{border:.55pt solid #9aaab6!important;padding:1.2mm 1.5mm;vertical-align:top}th{font-size:9pt;background:#e8eff4!important;color:#163b57!important}tbody tr{break-inside:avoid;page-break-inside:avoid;background:#fff!important}th.num,td.num{width:8mm}.print-value,.shared-preview .preview-value{display:block;white-space:pre-wrap;overflow-wrap:anywhere;min-height:5mm;font-size:10pt;color:#1b3446;padding:.7mm 0}.grid .print-value{border-bottom:.5pt solid #b8c4cc;min-height:6mm}td .print-value,td .preview-value{min-height:8mm;padding:0;font-size:9.5pt}.intro{border:0;border-radius:0;background:none;padding:1mm 0;margin:3mm 0;font-size:10pt;line-height:1.8;break-inside:avoid}.intro .print-value,.shared-preview .intro .preview-value{display:inline;white-space:normal;padding:0 1mm;border-bottom:.5pt dotted #a5adb4}.signatures{grid-template-columns:repeat(2,minmax(0,1fr))!important;margin-top:5mm;gap:5mm;break-inside:avoid}.signature{border:0;border-top:.6pt solid #a6b0b6;background:none;border-radius:0;padding:2mm 0;min-height:13mm;font-size:10pt}.sig-preview{height:14mm;object-fit:contain}.logo:not([src]){visibility:hidden}#signerView[hidden],#editor[hidden]{display:none!important}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 </style>
+
 <script>if(new URLSearchParams(location.search).has('meeting'))document.documentElement.classList.add('alimr-link-mode');</script>
 
 <style id="alimr-form-identity">
@@ -91,6 +93,7 @@ tbody tr:nth-child(even){background:#f5faf8}
  .signature .print-value,.signature .preview-value{text-align:center;padding:2mm 2mm;min-height:10mm}
 }
 </style>
+
 <style id="alimr-readable-mobile">
 @media screen {
 .signer-view{font-size:16px;line-height:1.85}.signer-view>h1,.shared-preview h1{font-size:26px}.signer-view h2,.shared-preview h2{font-size:20px;line-height:1.6}.shared-preview .preview-value,.shared-preview .intro,.shared-preview table,.shared-preview td,.shared-preview .signature,.shared-preview .ministry{font-size:16px;line-height:1.85}.shared-preview thead th,.shared-preview .grid>div>label{font-size:17px}.signer-view .note{font-size:14px}.signer-view input,.signer-view label{font-size:16px}.signer-view button{font-size:18px;min-height:46px}.shared-preview .intro .preview-value{font-size:16px}
@@ -98,8 +101,10 @@ tbody tr:nth-child(even){background:#f5faf8}
 @media screen and (max-width:720px){
 .signer-view{width:100%;margin:0;padding:10px;border-radius:0}.shared-preview{padding:10px}.shared-preview .grid{grid-template-columns:1fr}.shared-preview .recommendations-table,.shared-preview .members-table{min-width:0;display:block}.shared-preview .recommendations-table thead,.shared-preview .members-table thead{display:none}.shared-preview .recommendations-table tbody,.shared-preview .members-table tbody{display:block}.shared-preview .recommendations-table tr,.shared-preview .members-table tr{display:block;padding:10px;border-bottom:2px solid #b4cac5}.shared-preview .recommendations-table td,.shared-preview .members-table td{display:block;width:100%;border:0;padding:5px 8px}.shared-preview .recommendations-table td:before,.shared-preview .members-table td:before{display:block;font-weight:bold;color:#176260;font-size:15px}.shared-preview .recommendations-table td:nth-child(2):before{content:'التوصية'}.shared-preview .recommendations-table td:nth-child(3):before{content:'الجهة المكلفة بالتنفيذ'}.shared-preview .recommendations-table td:nth-child(4):before{content:'مدة التنفيذ'}.shared-preview .recommendations-table td:nth-child(5):before{content:'الجهة التابعة للتنفيذ'}.shared-preview .members-table td:nth-child(2):before{content:'الاسم'}.shared-preview .members-table td:nth-child(3):before{content:'الوصف الوظيفي'}.shared-preview .members-table td:nth-child(4):before{content:'التوقيع'}.shared-preview .agenda-table th.num{width:35px}.shared-preview .ministry{font-size:13px}.signer-view #signerMembers .cloud-panel{padding:12px}
 }
-</style></head><body>
+</style><style>.revision-banner{padding:10px;background:#e8f4ef;border:1px solid #b9d7cb;border-radius:6px;font-weight:bold}#cloudPanel select{padding:9px;max-width:100%;margin:8px 0}.members-table td small{display:block;font-size:10px;color:#536579;text-align:center}.members-table img{display:block;max-width:100%;height:65px;object-fit:contain}@media print{#alimrPrintDocument .members-table img{height:15mm;max-width:100%}.revision-banner{font-size:10pt;break-after:avoid}body:not(.alimr-print-ready) > *{display:none!important}}</style></head><body>
+
 <!-- شاشة دخول إدارة محاضر الاجتماعات؛ روابط توقيع الزملاء مستثناة -->
+
 <style>
 #alimrLogin{position:fixed;inset:0;z-index:999999;background:linear-gradient(145deg,#12365a,#1e5674);display:flex;align-items:center;justify-content:center;padding:20px;direction:rtl;font-family:Tahoma,Arial,sans-serif}
 #alimrLogin[hidden]{display:none!important}
@@ -111,34 +116,18 @@ tbody tr:nth-child(even){background:#f5faf8}
 #alimrLogin .login-error{min-height:24px;color:#b42318;font-size:13px;margin-top:10px}
 @media print{#alimrLogin{display:none!important}}
 </style>
+
 <div id="alimrLogin" role="dialog" aria-modal="true" aria-labelledby="alimrLoginTitle">
   <form class="login-card" id="alimrLoginForm">
     <div style="font-size:35px;color:#b89449">&#128274;</div>
     <h1 id="alimrLoginTitle">محاضر الاجتماعات</h1>
     <p>مدارس ابن رشد بجازان — القسم الأهلي</p>
-    <label for="alimrPassword">أدخل كلمة المرور للمتابعة</label>
-    <input id="alimrPassword" type="password" inputmode="numeric" autocomplete="off" required placeholder="كلمة المرور">
+    <label for="alimrEmail">البريد الإلكتروني لحساب الإدارة</label><input id="alimrEmail" type="email" autocomplete="username" required><label for="alimrPassword">كلمة المرور</label>
+    <input id="alimrPassword" type="password" autocomplete="current-password" required placeholder="كلمة المرور">
     <button type="submit">دخول المنصة</button>
     <div id="alimrLoginError" class="login-error" aria-live="polite"></div>
   </form>
 </div>
-<script>
-(function(){
-  const overlay=document.getElementById('alimrLogin');
-  // رابط الاجتماع المخصص للزملاء يظل متاحًا للاطلاع والتوقيع دون كلمة مرور الإدارة.
-  const isSigner=new URLSearchParams(location.search).has('meeting');
-  if(isSigner || sessionStorage.getItem('alimr_admin_access')==='yes') {overlay.hidden=true;return;}
-  document.getElementById('alimrLoginForm').addEventListener('submit',function(e){
-    e.preventDefault();
-    if(document.getElementById('alimrPassword').value==='134679'){
-      sessionStorage.setItem('alimr_admin_access','yes');overlay.hidden=true;
-    }else{
-      document.getElementById('alimrLoginError').textContent='كلمة المرور غير صحيحة';
-      document.getElementById('alimrPassword').value='';
-    }
-  });
-})();
-</script>
 
 <nav class="nav alimr-topbar" aria-label="إدارة محاضر الاجتماعات"><div class="nav-inner"><div class="alimr-brand"><strong>محاضر الاجتماعات</strong><span>مدارس ابن رشد بجازان — القسم الأهلي</span></div><div class="alimr-nav-actions"><button id="showEditor" class="active" type="button">محضر اجتماع</button><button id="showArchive" type="button">أرشيف الاجتماعات</button><button id="goCloudPanel" type="button">التوقيع السحابي</button></div></div></nav>
 
@@ -157,189 +146,67 @@ tbody tr:nth-child(even){background:#f5faf8}
 <p class="intro">إنه في تمام الساعة <input class="inline" placeholder="الساعة"> يوم <input class="inline" placeholder="اليوم"> الموافق <input class="inline" placeholder="التاريخ"> تمت مناقشة وتبادل الآراء والرؤى التطويرية، وعليه تمت التوصيات بالآتي:</p>
 <h2>التوصيات</h2><div class="table-wrap"><table class="recommendations-table"><thead><tr><th class="num">م</th><th>التوصية</th><th>الجهة المكلفة بالتنفيذ</th><th>مدة التنفيذ</th><th>الجهة التابعة للتنفيذ</th></tr></thead><tbody id="recommendations"></tbody></table></div>
 <h2>الأعضاء والتوقيعات (تُضاف تلقائيًا من روابط التوقيع)</h2><div class="table-wrap"><table class="members-table"><thead><tr><th class="num">م</th><th>الاسم</th><th>الوصف الوظيفي</th><th>التوقيع</th></tr></thead><tbody id="members"></tbody></table></div><div class="signatures"><div class="signature"><strong class="signature-heading">معدّ المحضر</strong><input placeholder="الاسم والتوقيع"></div><div class="signature"><strong class="signature-heading">اعتماد قائد المدرسة</strong><input placeholder="الاسم والتوقيع"></div></div>
-<div class="actions"><button type="button" id="saveMeeting">حفظ المحضر في الأرشيف</button><button type="button" id="newMeeting" class="secondary">محضر جديد</button><label class="upload">إضافة شعار المدرسة<input id="logoUpload" type="file" accept="image/*"></label><button id="addRow" type="button">إضافة توصية</button><button onclick="window.print()" type="button">طباعة / حفظ PDF</button><button class="secondary" onclick="saveDraft()" type="button">حفظ مسودة على الجهاز</button><button class="secondary" onclick="clearDraft()" type="button">مسح المسودة</button></div>
-<p class="note">الأرشيف والتوقيعات محفوظة على هذا المتصفح والجهاز فقط، وقد تُفقد عند مسح بيانات المتصفح. لا تستخدم جهازًا مشتركًا للمحاضر الخاصة. التوقيع المرسوم ليس توقيعًا رقميًا موثّقًا للهوية.</p>
+<div class="actions"><button type="button" id="saveMeeting">حفظ المحضر في الأرشيف</button><button type="button" id="newMeeting" class="secondary">محضر جديد</button><label class="upload">إضافة شعار المدرسة<input id="logoUpload" type="file" accept="image/*"></label><button id="addRow" type="button">إضافة توصية</button><button onclick="printMeeting()" type="button">طباعة / حفظ PDF</button><button class="secondary" onclick="saveDraft()" type="button">حفظ مسودة على الجهاز</button><button class="secondary" onclick="clearDraft()" type="button">مسح المسودة</button></div>
+<p class="note">المحاضر السحابية والتوقيعات تحفظ على الخادم. المسودات المحلية تحفظ على هذا الجهاز فقط. التوقيع المرسوم ليس توقيعًا رقميًا موثّقًا للهوية.</p>
 </div>
-<section id="archive" class="archive" hidden><h1>أرشيف محاضر الاجتماعات</h1><p class="note">يمكن البحث وفتح المحاضر وتعديلها وحذفها. الحفظ محلي على هذا الجهاز فقط.</p><input id="archiveSearch" class="search" placeholder="بحث باسم الاجتماع أو رقمه أو تاريخه" aria-label="البحث في الأرشيف"><div id="archiveList" class="archive-list"></div><div class="actions"><button type="button" id="archiveNew">إنشاء محضر جديد</button><button type="button" id="exportArchive" class="secondary">نسخة احتياطية JSON</button><label class="upload">استيراد نسخة احتياطية<input id="importArchive" type="file" accept="application/json,.json"></label></div></section>
+<section id="archive" class="archive" hidden><h1>أرشيف محاضر الاجتماعات</h1><p class="note">هذه القائمة للمحاضر المحلية؛ المحاضر السحابية في القسم التالي.</p><input id="archiveSearch" class="search" placeholder="بحث باسم الاجتماع أو رقمه أو تاريخه" aria-label="البحث في الأرشيف"><div id="archiveList" class="archive-list"></div><div class="actions"><button type="button" id="archiveNew">إنشاء محضر جديد</button><button type="button" id="exportArchive" class="secondary">نسخة احتياطية JSON</button><label class="upload">استيراد نسخة احتياطية<input id="importArchive" type="file" accept="application/json,.json"></label></div></section>
 
 <div class="modal" id="signatureModal" hidden role="dialog" aria-modal="true" aria-label="لوحة التوقيع"><div class="modal-inner"><h2 id="signatureTitle">توقيع العضو</h2><p class="note">وقّع بإصبعك داخل المستطيل، ثم اضغط اعتماد التوقيع.</p><canvas id="signatureCanvas"></canvas><div class="actions"><button type="button" id="confirmSignature">اعتماد التوقيع</button><button type="button" id="eraseSignature" class="secondary">مسح وإعادة</button><button type="button" id="cancelSignature" class="secondary">إلغاء</button></div></div></div>
 <script>
-const tbody=document.getElementById('recommendations');
-function addRow(values=[]){const tr=document.createElement('tr');const number=document.createElement('td');number.className='num';number.textContent=tbody.children.length+1;tr.appendChild(number);for(let i=0;i<4;i++){const td=document.createElement('td');const ta=document.createElement('textarea');ta.setAttribute('aria-label',['التوصية','الجهة المكلفة','مدة التنفيذ','الجهة التابعة'][i]);ta.value=values[i]||'';td.appendChild(ta);tr.appendChild(td)}tbody.appendChild(tr)}
-if(!document.documentElement.classList.contains("alimr-link-mode"))for(let i=0;i<5;i++)addRow();document.getElementById('addRow').onclick=()=>addRow();
-document.getElementById('logoUpload').onchange=e=>{const file=e.target.files[0];if(!file)return;const reader=new FileReader();reader.onload=()=>{document.getElementById('logo').src=reader.result};reader.readAsDataURL(file)};
-function saveDraft(){try{const fields=[...document.querySelectorAll('input:not([type=file]),textarea')].map(e=>e.value);localStorage.setItem('meetingDraft',JSON.stringify({fields,rows:tbody.children.length}));alert('تم حفظ المسودة في هذا المتصفح')}catch(e){alert('تعذر حفظ المسودة؛ قد تكون مساحة التخزين غير كافية')}}
-function loadDraft(){try{const raw=localStorage.getItem('meetingDraft');if(!raw)return;const d=JSON.parse(raw);while(tbody.children.length<(d.rows||5))addRow();[...document.querySelectorAll('input:not([type=file]),textarea')].forEach((e,i)=>{e.value=d.fields[i]||''})}catch(e){}}
-function clearDraft(){if(confirm('هل تريد مسح المسودة المحفوظة وإفراغ النموذج؟')){localStorage.removeItem('meetingDraft');location.reload()}}
-if(!document.documentElement.classList.contains("alimr-link-mode"))loadDraft();
-// التوقيع بالرسم بالإصبع أو الماوس، ويحفظ كصورة ضمن المحضر.
-let activeSignature=null, drawing=false, hasInk=false, currentMeetingId=null;
-const modal=document.getElementById('signatureModal'),canvas=document.getElementById('signatureCanvas'),ctx=canvas.getContext('2d');
-function prepareSignatures(){document.querySelectorAll('#members tr').forEach((tr,i)=>{const td=tr.cells[3];td.innerHTML='';const img=document.createElement('img');img.className='sig-preview';img.alt='توقيع العضو '+(i+1);img.hidden=true;const btn=document.createElement('button');btn.className='sig-button';btn.type='button';btn.textContent='✍ توقيع بالإصبع';btn.onclick=()=>openSignature(i);td.append(img,btn)})}
-function openSignature(i){activeSignature=i;document.getElementById('signatureTitle').textContent='توقيع العضو رقم '+(i+1);modal.hidden=false;canvas.width=900;canvas.height=330;ctx.lineWidth=7;ctx.strokeStyle='#003399';ctx.lineCap='round';ctx.lineJoin='round';hasInk=false;const img=document.querySelectorAll('.sig-preview')[i];if(img.dataset.signature){const picture=new Image();picture.onload=()=>ctx.drawImage(picture,0,0,canvas.width,canvas.height);picture.src=img.dataset.signature;hasInk=true}}
-function point(e){const r=canvas.getBoundingClientRect();return {x:(e.clientX-r.left)*canvas.width/r.width,y:(e.clientY-r.top)*canvas.height/r.height}}
-canvas.addEventListener('pointerdown',e=>{drawing=true;canvas.setPointerCapture(e.pointerId);const p=point(e);ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(p.x+.1,p.y+.1);ctx.stroke();hasInk=true});canvas.addEventListener('pointermove',e=>{if(!drawing)return;const p=point(e);ctx.lineTo(p.x,p.y);ctx.stroke()});['pointerup','pointercancel','lostpointercapture'].forEach(t=>canvas.addEventListener(t,()=>drawing=false));
-document.getElementById('eraseSignature').onclick=()=>{ctx.clearRect(0,0,canvas.width,canvas.height);hasInk=false};document.getElementById('cancelSignature').onclick=()=>modal.hidden=true;
-document.getElementById('confirmSignature').onclick=()=>{if(!hasInk){alert('يرجى التوقيع أولًا');return}const img=document.querySelectorAll('.sig-preview')[activeSignature];img.src=canvas.toDataURL('image/png');img.dataset.signature=img.src;img.hidden=false;img.nextElementSibling.textContent='تعديل التوقيع';modal.hidden=true};
-prepareSignatures();
-const archiveKey='ibnrushd_meetings_v1';function getArchive(){try{const a=JSON.parse(localStorage.getItem(archiveKey)||'[]');return Array.isArray(a)?a:[]}catch{return []}}
-function fields(){return [...document.querySelectorAll('#editor input:not([type=file]),#editor textarea')]}
-function getMeeting(){return {id:currentMeetingId||('m'+Date.now()),updated:new Date().toISOString(),values:fields().map(e=>e.value),recommendations:tbody.children.length,signatures:[...document.querySelectorAll('.sig-preview')].map(e=>e.dataset.signature||''),logo:document.getElementById('logo').getAttribute('src')||''}}
-function setMeeting(m){while(tbody.children.length<(m.recommendations||5))addRow();while(tbody.children.length>(m.recommendations||5))tbody.lastElementChild.remove();fields().forEach((e,i)=>e.value=m.values?.[i]||'');document.querySelectorAll('.sig-preview').forEach((img,i)=>{img.dataset.signature=m.signatures?.[i]||'';img.hidden=!img.dataset.signature;img.removeAttribute('src');if(img.dataset.signature)img.src=img.dataset.signature;img.nextElementSibling.textContent=img.dataset.signature?'تعديل التوقيع':'✍ توقيع بالإصبع'});if(m.logo)document.getElementById('logo').src=m.logo;currentMeetingId=m.id||null;document.getElementById('currentStatus').textContent=currentMeetingId?'تحرير محضر محفوظ':'محضر جديد — لم يُحفظ بعد'}
-function newMeeting(){if(!confirm('إنشاء محضر جديد؟ تأكد من حفظ المحضر الحالي أولًا.'))return;setMeeting({values:[],recommendations:5,signatures:[]});localStorage.removeItem('meetingDraft');show('editor')}
-function saveMeeting(){const m=getMeeting();const a=getArchive(),i=a.findIndex(x=>x.id===m.id);if(i>=0)a[i]=m;else a.unshift(m);try{localStorage.setItem(archiveKey,JSON.stringify(a));currentMeetingId=m.id;document.getElementById('currentStatus').textContent='محفوظ في الأرشيف — '+new Date(m.updated).toLocaleString('ar-SA');alert('تم حفظ المحضر والتوقيعات في الأرشيف على هذا الجهاز')}catch(e){alert('تعذر الحفظ: قد تكون مساحة تخزين المتصفح ممتلئة. جرّب تصدير نسخة احتياطية أو تقليل حجم الشعار.')}}
-function show(view){document.getElementById('editor').hidden=view!=='editor';document.getElementById('archive').hidden=view!=='archive';document.getElementById('showEditor').classList.toggle('active',view==='editor');document.getElementById('showArchive').classList.toggle('active',view==='archive');if(view==='archive')renderArchive();window.scrollTo(0,0)}
-const esc=t=>String(t||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-function renderArchive(){const q=document.getElementById('archiveSearch').value.trim().toLowerCase(),list=document.getElementById('archiveList');list.innerHTML='';const a=getArchive().filter(m=>[m.values?.[0],m.values?.[1],m.updated].some(x=>String(x||'').toLowerCase().includes(q)));if(!a.length){list.textContent='لا توجد محاضر مطابقة في الأرشيف.';return}a.forEach(m=>{const item=document.createElement('div');item.className='archive-item';const info=document.createElement('div');info.innerHTML='<strong>'+esc(m.values?.[0]||'اجتماع دون عنوان')+'</strong><div>رقم الاجتماع: '+esc(m.values?.[1]||'—')+' | آخر حفظ: '+esc(new Date(m.updated).toLocaleString('ar-SA'))+'</div>';const actions=document.createElement('div');actions.className='actions';const open=document.createElement('button');open.textContent='فتح / تعديل';open.onclick=()=>{setMeeting(m);show('editor')};const del=document.createElement('button');del.className='secondary';del.textContent='حذف';del.onclick=()=>{if(!confirm('حذف هذا المحضر نهائيًا من هذا الجهاز؟'))return;localStorage.setItem(archiveKey,JSON.stringify(getArchive().filter(x=>x.id!==m.id)));renderArchive()};actions.append(open,del);item.append(info,actions);list.append(item)})}
-document.getElementById('saveMeeting').onclick=saveMeeting;document.getElementById('newMeeting').onclick=newMeeting;document.getElementById('archiveNew').onclick=newMeeting;document.getElementById('showEditor').onclick=()=>show('editor');document.getElementById('showArchive').onclick=()=>show('archive');document.getElementById('archiveSearch').oninput=renderArchive;
-document.getElementById('exportArchive').onclick=()=>{const blob=new Blob([JSON.stringify(getArchive(),null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='ibn-rushd-meeting-archive.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
-document.getElementById('importArchive').onchange=async e=>{const file=e.target.files[0];if(!file)return;try{const data=JSON.parse(await file.text());if(!Array.isArray(data)||!data.every(x=>x&&typeof x.id==='string'&&Array.isArray(x.values)))throw Error();if(!confirm('استيراد المحاضر ودمجها مع الأرشيف الحالي؟'))return;const merged=new Map(getArchive().map(m=>[m.id,m]));data.forEach(m=>merged.set(m.id,m));localStorage.setItem(archiveKey,JSON.stringify([...merged.values()]));renderArchive();alert('تم استيراد الأرشيف')}catch{alert('ملف النسخة الاحتياطية غير صالح أو المساحة غير كافية')}};
+'use strict';
+const $=id=>document.getElementById(id), editor=$('editor'), body=$('recommendations'), token=new URLSearchParams(location.search).get('meeting'), linkMode=new URLSearchParams(location.search).has('meeting');
+const CLOUD_URL='https://tuojlwdfqoiohkkcuqqj.supabase.co', CLOUD_KEY='sb_publishable_6ohoPmG4cUZslRgMtV15rw_2KSMU5Lr';
+let access='', activeToken='', current=null, dirty=false, busy=false, localId=null, pendingSign=null, signerMeeting=null;
+const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!=null)n.textContent=text;if(cls)n.className=cls;return n};
+const button=(text,fn)=>{const b=el('button',text);b.type='button';b.onclick=fn;return b};
+const status=t=>$('cloudStatus').textContent=t;
+const fields=()=>[...editor.querySelectorAll('input:not([type=file]),textarea')];
+const safeImage=s=>typeof s==='string'&&/^data:image\/(png|jpeg|jpg|webp|gif);base64,[A-Za-z0-9+/=\s]+$/i.test(s);
+function addRow(){if(body.rows.length>=500)return;const r=body.insertRow();r.insertCell().textContent=body.rows.length;r.cells[0].className='num';['التوصية','الجهة المكلفة','مدة التنفيذ','الجهة التابعة'].forEach(a=>{const t=el('textarea');t.setAttribute('aria-label',a);r.insertCell().append(t)})}
+function normalizedCount(v){const n=Number(v);return Number.isInteger(n)&&n>=1&&n<=500?n:5}
+function setFields(c){body.replaceChildren();for(let i=0;i<normalizedCount(c?.recommendations);i++)addRow();fields().forEach((f,i)=>f.value=c?.values?.[i]??'');if(safeImage(c?.logo))$('logo').src=c.logo;else $('logo').removeAttribute('src');dirty=false}
+function content(){const values=fields().map(f=>f.value);return {values,recommendations:body.rows.length,logo:$('logo').getAttribute('src')||'',title:values[0].trim()}}
+function validate(){if(!content().title){alert('أدخل اسم الاجتماع');return false}return true}
+function guard(){return !busy&&(!dirty||confirm('توجد تعديلات غير محفوظة. هل تريد المتابعة دون حفظها؟'))}
+async function api(path,payload,bearer=CLOUD_KEY){const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),30000);try{const res=await fetch(CLOUD_URL+path,{method:'POST',headers:{apikey:CLOUD_KEY,Authorization:'Bearer '+bearer,'Content-Type':'application/json'},body:JSON.stringify(payload),signal:controller.signal});const data=await res.json().catch(()=>null);if(!res.ok)throw Error(data?.message||data?.msg||data?.error_description||('HTTP '+res.status));return data}finally{clearTimeout(timer)}}
+function rpc(name,args={},admin=false){if(admin&&!access)throw Error('سجل الدخول إلى الإدارة أولًا');return api('/rest/v1/rpc/'+name,args,admin?access:CLOUD_KEY)}
+async function login(e){e.preventDefault();const form=$('alimrLoginForm'),submit=form.querySelector('button');submit.disabled=true;$('alimrLoginError').textContent='جارٍ التحقق...';try{const a=await api('/auth/v1/token?grant_type=password',{email:$('alimrEmail').value.trim(),password:$('alimrPassword').value});access=a.access_token;await rpc('alimr_v3_admin_check',{},true);$('alimrPassword').value='';$('alimrLogin').hidden=true;for(const n of [editor,$('cloudPanel'),document.querySelector('.nav'),$('archive')])n.inert=false;status('تم تسجيل دخول الإدارة.');}catch(e){access='';$('alimrLoginError').textContent='تعذر الدخول: '+e.message}finally{submit.disabled=false}}
+function show(view){editor.hidden=view!=='editor';$('archive').hidden=view!=='archive';$('signerView').hidden=true;$('cloudPanel').hidden=false;$('showEditor').classList.toggle('active',view==='editor');$('showArchive').classList.toggle('active',view==='archive');if(view==='archive')renderLocal();window.scrollTo(0,0)}
+function signatureRows(target,sigs,rev){target.replaceChildren();for(const [i,s] of (sigs||[]).entries()){const row=target.insertRow();row.insertCell().textContent=i+1;row.cells[0].className='num';row.insertCell().textContent=s.name||'—';row.insertCell().textContent=s.role||'—';const td=row.insertCell();if(safeImage(s.image)){const img=el('img',null,'sig-preview');img.alt='توقيع '+(s.name||'العضو');img.src=s.image;img.loading='eager';td.append(img)}else td.append(el('span','صورة غير متاحة'));if(s.signed_at)td.append(el('small',new Date(s.signed_at).toLocaleString('ar-SA')));if(s.revision_number&&rev&&s.revision_number!==rev)td.append(el('strong','إصدار '+s.revision_number));}}
+function renderPreview(m){const host=$('signerPreview');host.replaceChildren();const clone=editor.cloneNode(true);clone.removeAttribute('id');clone.removeAttribute('inert');clone.hidden=false;clone.classList.add('shared-preview');const rec=clone.querySelector('#recommendations');rec.replaceChildren();for(let i=0;i<normalizedCount(m.content.recommendations);i++){const r=rec.insertRow();r.insertCell().textContent=i+1;r.cells[0].className='num';for(let k=0;k<4;k++)r.insertCell().append(el('textarea'))}clone.querySelectorAll('.actions,.status,.logo-label,.note,button,.revision-banner').forEach(n=>n.remove());[...clone.querySelectorAll('input:not([type=file]),textarea')].forEach((n,i)=>n.replaceWith(el('span',String(m.content.values?.[i]??'').replace(n.type==='datetime-local'?'T':'\u0000',' '),'preview-value')));const logo=clone.querySelector('.logo');if(safeImage(m.content.logo))logo.src=m.content.logo;else logo.removeAttribute('src');const member=clone.querySelector('#members');signatureRows(member,m.signatures||[],m.revision_number);if(!Array.isArray(m.signatures)){const table=member.closest('.table-wrap');const heading=table.previousElementSibling;heading.textContent='التوقيعات على هذا الإصدار: '+(m.signed_count||0);table.remove()}const banner=el('p','الإصدار '+m.revision_number+(m.closed?' — مغلق':' — مفتوح')+((m.current_revision&&m.current_revision!==m.revision_number)?' — نسخة سابقة':'') ,'revision-banner');clone.querySelector('h1').after(banner);clone.querySelectorAll('[id]').forEach(n=>n.removeAttribute('id'));host.append(clone);return clone}
+const saveCloud=button('حفظ تعديل المحضر السحابي',saveUpdate),closeCloud=button('إغلاق التوقيع وأرشفة المحضر',closeMeeting),versions=el('select');versions.setAttribute('aria-label','إصدار المحضر');
+$('saveMeeting').after(saveCloud);$('cloudPanel').querySelector('.actions').append(closeCloud);$('cloudStatus').after(versions);versions.onchange=()=>{if(guard())openCloud(activeToken,Number(versions.value));else versions.value=String(current?.revision_number||'')};
+const banner=el('p','','revision-banner');$('currentStatus').after(banner);
+function controls(){const cloud=!!activeToken, locked=cloud&&(current?.closed||current?.revision_number!==current?.current_revision);saveCloud.hidden=!cloud||locked;closeCloud.hidden=!cloud||locked;versions.hidden=!cloud;$('cloudCreate').disabled=cloud;$('cloudRefresh').disabled=!cloud;$('copyCloudLink').disabled=!cloud;$('saveMeeting').hidden=cloud;for(const f of fields())f.readOnly=!!locked;$('addRow').disabled=!!locked;$('logoUpload').disabled=!!locked;banner.hidden=!cloud;banner.textContent=cloud?'الإصدار '+current.revision_number+(locked?' — للقراءة فقط':' — قابل للتعديل')+' | التوقيعات: '+current.signatures.length:'';}
+function reset(c={},id=null){activeToken='';current=null;localId=id;setFields(c);signatureRows($('members'),c.signatures?.filter(s=>s&&typeof s==='object')||[],1);$('cloudLink').value='';controls();$('currentStatus').textContent=id?'محضر محلي محفوظ':'محضر جديد';status('لم يُحدد محضر سحابي');show('editor')}
+function displayCloud(m,t){activeToken=t;current=m;localId=null;setFields(m.content);signatureRows($('members'),m.signatures,m.revision_number);versions.replaceChildren();for(const v of m.versions||[]){const o=el('option','الإصدار '+v.revision_number+' — '+v.signed_count+' توقيع');o.value=v.revision_number;versions.append(o)}versions.value=m.revision_number;$('cloudLink').value=location.origin+location.pathname+'?meeting='+encodeURIComponent(t);$('currentStatus').textContent='محضر سحابي';controls();status('عدد التوقيعات على هذا الإصدار: '+m.signatures.length);show('editor')}
+async function openCloud(t,rev=null){if(busy)return;busy=true;try{const m=await rpc('alimr_v3_admin_read',{p_token:t,p_revision:rev},true);displayCloud(m,t)}catch(e){alert('تعذر فتح المحضر: '+e.message)}finally{busy=false}}
+async function list(closedOnly=false){const target=$(closedOnly?'finalArchiveList':'cloudList');target.textContent='جارٍ التحميل...';try{const data=await rpc('alimr_v3_list',{},true);target.replaceChildren();const rows=data.filter(x=>!closedOnly||x.closed_at);if(!rows.length)target.textContent='لا توجد محاضر';for(const x of rows){const row=el('div',null,'archive-item');row.append(el('strong',x.title+' — '+new Date(x.created_at).toLocaleDateString('ar-SA')+' — الإصدار '+x.revision_number+' — '+x.signed_count+' توقيع حالي / '+x.total_signed_count+' إجمالي — '+(x.closed_at?'مغلق':'مفتوح')));row.append(button('فتح المحضر',()=>{if(guard())openCloud(x.token)}));target.append(row)}if(closedOnly){const old=await rpc('alimr_v3_legacy_list',{},true);if(old.length){target.append(el('h3','الأرشيف النهائي القديم'));for(const x of old){const row=el('div',null,'archive-item');row.append(el('strong',x.title+' — '+x.signed_count+' توقيع'));row.append(button('تنزيل النسخة الأصلية JSON',async()=>{try{const data=await rpc('alimr_v3_legacy_read',{p_token:x.token},true);const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));const a=el('a');a.href=url;a.download='alimr-legacy-archive.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}catch(e){alert(e.message)}}));target.append(row)}}}}catch(e){target.append(el('p','تعذر تحميل المحاضر: '+e.message))}}
+async function createCloud(){if(busy||activeToken||!validate()||!confirm('إنشاء رابط توقيع لهذا المحضر؟'))return;busy=true;try{const t=await rpc('alimr_v3_create',{p_content:{...content(),created:new Date().toISOString()}},true);const m=await rpc('alimr_v3_admin_read',{p_token:t},true);displayCloud(m,t);status('تم إنشاء الرابط. أرسله للمعلمين.')}catch(e){alert('تعذر إكمال العملية: '+e.message+' — تحقق من القائمة قبل تكرار الإنشاء.')}finally{busy=false}}
+async function saveUpdate(){if(busy||!activeToken||!validate())return;if(!dirty){status('لا توجد تعديلات للحفظ');return}if(!confirm('سيتم إنشاء إصدار جديد عند تغيير المحتوى. تبقى التوقيعات السابقة محفوظة في إصدارها، ويجب التوقيع على الإصدار الجديد. متابعة؟'))return;busy=true;saveCloud.disabled=true;try{const t=activeToken;const rev=await rpc('alimr_v3_update',{p_token:t,p_expected_revision:current.revision_number,p_content:content()},true);const m=await rpc('alimr_v3_admin_read',{p_token:t,p_revision:rev},true);displayCloud(m,t);status('تم الحفظ سحابيًا — الإصدار '+rev+' — الرابط نفسه.')}catch(e){alert('تعذر إكمال الحفظ: '+e.message+' — تحقق من آخر إصدار قبل المحاولة مجددًا.')}finally{busy=false;saveCloud.disabled=false}}
+async function closeMeeting(){if(!activeToken||busy||dirty){alert('احفظ التعديلات أولًا');return}if(!confirm('إغلاق التوقيع على الإصدار الحالي نهائيًا؟'))return;busy=true;try{await rpc('alimr_v3_close',{p_token:activeToken,p_expected_revision:current.revision_number},true);displayCloud(await rpc('alimr_v3_admin_read',{p_token:activeToken},true),activeToken);status('تم إغلاق التوقيع.')}catch(e){alert(e.message)}finally{busy=false}}
+function getLocal(){try{const x=JSON.parse(localStorage.getItem('ibnrushd_meetings_v1')||'[]');return Array.isArray(x)?x:[]}catch{return []}}
+function saveMeeting(){if(activeToken)return;if(!validate())return;try{const m={...content(),id:localId||crypto.randomUUID(),updated:new Date().toISOString(),signatures:[]};const old=getLocal();const prior=old.find(v=>v.id===m.id);if(prior)m.signatures=prior.signatures||[];localStorage.setItem('ibnrushd_meetings_v1',JSON.stringify([m,...old.filter(v=>v.id!==m.id)]));localId=m.id;dirty=false;$('currentStatus').textContent='محفوظ محليًا'}catch(e){alert(e.message)}}
+function renderLocal(){const q=$('archiveSearch').value.trim();const box=$('archiveList');box.replaceChildren();for(const m of getLocal().filter(x=>JSON.stringify([x.values?.[0],x.values?.[1],x.updated]).includes(q))){const row=el('div',null,'archive-item');row.append(el('strong',m.values?.[0]||'محضر محلي'));row.append(button('فتح محليًا',()=>{if(guard())reset(m,m.id)}));box.append(row)}if(!box.children.length)box.textContent='لا توجد محاضر محلية مطابقة'}
+function saveDraft(){if(activeToken){alert('استخدم حفظ التعديل السحابي');return}try{localStorage.setItem('alimr_v3_draft',JSON.stringify(content()));alert('تم حفظ المسودة')}catch(e){alert(e.message)}}
+function clearDraft(){if(activeToken){alert('لا يمكن مسح محضر سحابي بهذه الخدمة');return}if(confirm('مسح المسودة المحلية؟')){localStorage.removeItem('alimr_v3_draft');localStorage.removeItem('meetingDraft');reset()}}
+const canvas=$('signatureCanvas'),ctx=canvas.getContext('2d'),modal=$('signatureModal');let drawing=false,ink=false;
+function startCanvas(){canvas.width=900;canvas.height=330;ctx.lineWidth=7;ctx.strokeStyle='#003399';ctx.lineCap='round';ctx.lineJoin='round';ink=false;drawing=false;modal.hidden=false}
+function point(e){const r=canvas.getBoundingClientRect();return [(e.clientX-r.left)*canvas.width/r.width,(e.clientY-r.top)*canvas.height/r.height]}
+canvas.onpointerdown=e=>{drawing=true;canvas.setPointerCapture(e.pointerId);const [x,y]=point(e);ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x+.1,y+.1);ctx.stroke();ink=true};canvas.onpointermove=e=>{if(drawing){ctx.lineTo(...point(e));ctx.stroke()}};for(const n of ['pointerup','pointercancel','lostpointercapture'])canvas.addEventListener(n,()=>drawing=false);
+$('eraseSignature').onclick=()=>{if(!busy&&!pendingSign?.sent){ctx.clearRect(0,0,canvas.width,canvas.height);ink=false;}};$('cancelSignature').onclick=()=>{if(!busy&&!pendingSign?.sent){modal.hidden=true;pendingSign=null}};
+async function loadSigner(){if(busy||!modal.hidden)return;busy=true;const info=$('signerInfo'),members=$('signerMembers');try{const m=await rpc('alimr_v3_read',{p_token:token});if(!m?.content)throw Error('الرابط غير صالح');signerMeeting=m;info.replaceChildren(el('h2',m.content.title||'محضر اجتماع'),el('p','الإصدار '+m.revision_number+' — '+(m.signed_count||0)+' توقيع حالي. اقرأ المحضر قبل التوقيع.'));renderPreview(m);members.replaceChildren();if(m.closed){members.append(el('p','تم إغلاق التوقيع.'));return}const name=el('input'),role=el('input');name.placeholder='الاسم الثلاثي';role.placeholder='الصفة الوظيفية (اختياري)';name.maxLength=role.maxLength=120;const form=el('div',null,'cloud-panel');form.append(el('label','اسم المعلم'),name,el('label','الوصف الوظيفي'),role,button('✍ تسجيل الاسم والتوقيع',()=>{if(name.value.trim().length<5){alert('أدخل اسمك الثلاثي');return}if(!confirm('أقر أنني صاحب الاسم وأنني اطلعت على الإصدار '+m.revision_number+' من المحضر.'))return;pendingSign={p_token:token,p_revision:m.revision_number,p_name:name.value.trim(),p_role:role.value.trim(),p_request_id:crypto.randomUUID(),sent:false};$('signatureTitle').textContent='التوقيع — الإصدار '+m.revision_number;startCanvas()}));members.append(form)}catch(e){signerMeeting=null;info.textContent='تعذر فتح المحضر: '+e.message;members.replaceChildren();$('signerPreview').replaceChildren()}finally{busy=false}}
+let checkingSigner=false;
+async function checkSigner(){if(!linkMode||document.hidden||busy||checkingSigner||!modal.hidden||!signerMeeting)return;checkingSigner=true;try{const m=await rpc('alimr_v3_read',{p_token:token});if(m&&(m.revision_number!==signerMeeting.revision_number||m.closed!==signerMeeting.closed)){await loadSigner()}else if(m&&m.signed_count!==signerMeeting.signed_count){signerMeeting.signed_count=m.signed_count;const count=$('signerPreview').querySelector('.members-table');if(!count)renderPreview(m);const info=$('signerInfo').querySelector('p');if(info)info.textContent='الإصدار '+m.revision_number+' — '+m.signed_count+' توقيع حالي. اقرأ المحضر قبل التوقيع.'}}catch{}finally{checkingSigner=false}}
+$('confirmSignature').onclick=async()=>{if(busy||!ink||!pendingSign)return;busy=true;const b=$('confirmSignature');b.disabled=true;try{if(!pendingSign.sent){pendingSign.p_image=canvas.toDataURL('image/png');pendingSign.sent=true}const {sent,...payload}=pendingSign;await rpc('alimr_v3_sign',payload);pendingSign=null;modal.hidden=true;alert('تم حفظ توقيعك على الإصدار المحدد.');busy=false;await loadSigner()}catch(e){if(/تغير إصدار|التوقيع مغلق|غير صالح|غير موجود/.test(e.message)){pendingSign=null;modal.hidden=true;alert(e.message);busy=false;await loadSigner()}else alert('لم نتأكد من الحفظ: '+e.message+' — أعد الضغط على اعتماد التوقيع لإعادة نفس الطلب دون تكرار.')}finally{busy=false;b.disabled=false}};
+async function printMeeting(){if(activeToken&&dirty){alert('احفظ التعديل أولًا أو افتح الإصدار السابق للطباعة');return}if(activeToken){if(busy)return;busy=true;try{const fresh=await rpc('alimr_v3_admin_read',{p_token:activeToken,p_revision:current.revision_number},true);displayCloud(fresh,activeToken)}catch(e){alert('تعذر استرجاع التوقيعات للطباعة: '+e.message);return}finally{busy=false}}const imgs=[...editor.querySelectorAll('img[src]')];await Promise.allSettled(imgs.map(i=>i.decode()));window.print()}
+function setupPrint(){document.getElementById('alimrPrintDocument')?.remove();document.body.classList.remove('alimr-print-ready');if(!linkMode&&(!$('alimrLogin').hidden||dirty&&activeToken))return;const src=linkMode?$('signerPreview').querySelector('.shared-preview'):editor.hidden?null:editor;if(!src)return;const clone=src.cloneNode(true);clone.removeAttribute('id');clone.removeAttribute('inert');clone.hidden=false;const originals=[...src.querySelectorAll('input:not([type=file]),textarea')];[...clone.querySelectorAll('input:not([type=file]),textarea')].forEach((n,i)=>n.replaceWith(el('span',String(originals[i]?.value??'').replace(n.type==='datetime-local'?'T':'\u0000',' '),'print-value')));clone.querySelectorAll('.actions,.note,.status,.logo-label,button,.upload').forEach(n=>n.remove());clone.querySelectorAll('[id]').forEach(n=>n.removeAttribute('id'));clone.querySelectorAll('img').forEach(n=>n.loading='eager');const print=el('div',null,'alimr-print-document');print.id='alimrPrintDocument';print.append(clone);document.body.append(print);document.body.classList.add('alimr-print-ready')}
+window.addEventListener('beforeprint',setupPrint);window.addEventListener('afterprint',()=>{document.getElementById('alimrPrintDocument')?.remove();document.body.classList.remove('alimr-print-ready')});
+$('alimrLoginForm').onsubmit=login;$('cloudCreate').onclick=createCloud;$('cloudArchive').onclick=()=>list();$('finalArchiveButton').onclick=()=>list(true);$('cloudRefresh').onclick=()=>{if(activeToken&&guard())openCloud(activeToken,current.revision_number)};$('copyCloudLink').onclick=async()=>{try{await navigator.clipboard.writeText($('cloudLink').value);alert('تم النسخ')}catch{prompt('انسخ الرابط',$('cloudLink').value)}};
+$('saveMeeting').onclick=saveMeeting;$('newMeeting').onclick=$('archiveNew').onclick=()=>{if(guard())reset()};$('showEditor').onclick=()=>show('editor');$('showArchive').onclick=()=>{if(guard()){show('archive');list()}};$('goCloudPanel').onclick=()=>$('cloudPanel').scrollIntoView();$('archiveSearch').oninput=renderLocal;$('addRow').onclick=()=>{addRow();dirty=true};editor.addEventListener('input',()=>dirty=true);$('logoUpload').onchange=async e=>{const file=e.target.files[0];if(!file||file.size>1000000){alert('اختر صورة أقل من 1 ميغابايت');return}const r=new FileReader();r.onload=()=>{if(safeImage(r.result)){$('logo').src=r.result;dirty=true}else alert('صيغة الصورة غير مدعومة')};r.readAsDataURL(file)};
+$('exportArchive').onclick=()=>{const u=URL.createObjectURL(new Blob([JSON.stringify(getLocal(),null,2)],{type:'application/json'}));const a=el('a');a.href=u;a.download='alimr-local-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)};$('importArchive').onchange=async e=>{try{const f=e.target.files[0];if(!f)return;const a=JSON.parse(await f.text());if(!Array.isArray(a)||!a.every(x=>x&&typeof x.id==='string'&&Array.isArray(x.values)))throw Error('ملف غير صالح');if(!confirm('دمج النسخة المحلية؟'))return;const map=new Map(getLocal().map(x=>[x.id,x]));for(const x of a)if(!map.has(x.id))map.set(x.id,x);localStorage.setItem('ibnrushd_meetings_v1',JSON.stringify([...map.values()]));renderLocal()}catch(e){alert(e.message)}};
+const logout=button('تسجيل الخروج',()=>{if(!guard())return;access='';location.reload()});document.querySelector('.alimr-nav-actions').append(logout);$('signerRefresh').onclick=loadSigner;
+if(linkMode){$('alimrLogin').hidden=true;for(const n of [editor,$('cloudPanel'),document.querySelector('.nav'),$('archive')]){n.hidden=true;n.inert=true}$('signerView').hidden=false;loadSigner();window.addEventListener('focus',checkSigner);setInterval(checkSigner,20000)}
+else{for(const n of [editor,$('cloudPanel'),document.querySelector('.nav'),$('archive')])n.inert=true;let draft={};try{draft=JSON.parse(localStorage.getItem('alimr_v3_draft')||'{}')}catch{}reset(draft);$('alimrLogin').hidden=false}
 
-// خدمات Supabase: مفتاح publishable عام فقط، لا تستخدم service_role هنا مطلقًا.
-const CLOUD_URL='https://tuojlwdfqoiohkkcuqqj.supabase.co';
-const CLOUD_KEY='sb_publishable_6ohoPmG4cUZslRgMtV15rw_2KSMU5Lr';
-const CLOUD_STORAGE='ibnrushd_shared_links_v1';
-let sharedToken='', signerMode=false, signingSlot=-1;
-async function cloudRpc(fn,params){
- if(document.documentElement.classList.contains('alimr-link-mode')&&!['alimr_open_read','alimr_open_sign'].includes(fn))throw Error('هذه الصفحة مخصصة للاطلاع والتوقيع فقط.');
- const controller=new AbortController();const timer=setTimeout(()=>controller.abort(),20000);
- try{const r=await fetch(CLOUD_URL+'/rest/v1/rpc/'+fn,{method:'POST',headers:{'apikey':CLOUD_KEY,'Authorization':'Bearer '+CLOUD_KEY,'Content-Type':'application/json'},body:JSON.stringify(params),signal:controller.signal});const raw=await r.text();let obj;try{obj=JSON.parse(raw)}catch{obj=raw}if(!r.ok)throw Error(obj?.message||obj?.hint||('HTTP '+r.status));return obj}
- catch(e){if(e.name==='AbortError')throw Error('انتهت مهلة الاتصال. تحقق من الشبكة ثم أعد المحاولة. إذا كنت تحفظ توقيعًا، تحقق من حالة التوقيع قبل إرساله مجددًا.');throw e}finally{clearTimeout(timer)}
-}
-function getCloudLinks(){try{return JSON.parse(localStorage.getItem(CLOUD_STORAGE)||'[]')}catch{return []}}
-function saveCloudLink(token,title){let a=getCloudLinks().filter(x=>x.token!==token);a.unshift({token,title,created:new Date().toISOString()});localStorage.setItem(CLOUD_STORAGE,JSON.stringify(a))}
-function cloudLink(t){return location.origin+location.pathname+'?meeting='+encodeURIComponent(t)}
-function setCloudStatus(t){document.getElementById('cloudStatus').textContent=t}
-async function createShared(){
- if(!confirm('إنشاء محضر مشترك؟ سيتمكن كل من يحمل الرابط من إدخال اسمه والتوقيع، ولا يمكن تغيير محتوى النسخة بعد إنشائها.'))return;
- try{setCloudStatus('جارٍ إنشاء المحضر...');const m=getMeeting();const content={values:m.values,recommendations:m.recommendations,logo:m.logo||'',title:document.querySelector('#editor .grid input').value.trim(),created:new Date().toISOString()};
- const token=await cloudRpc('alimr_open_create',{p_content:content});sharedToken=token;document.getElementById('cloudLink').value=cloudLink(token);saveCloudLink(token,content.title||'محضر اجتماع');setCloudStatus('تم إنشاء رابط التوقيع. أرسله للأعضاء، وكل عضو يسجل اسمه بنفسه.');await refreshCloud()}
- catch(e){setCloudStatus('تعذر الإنشاء: '+e.message)}
-}
-function renderSignaturesInEditor(sigs){
- const body=document.getElementById('members');body.replaceChildren();
- sigs.forEach((sign,i)=>{const tr=document.createElement('tr');
- const n=document.createElement('td');n.className='num';n.textContent=i+1;
- const name=document.createElement('td');name.textContent=sign.name;
- const role=document.createElement('td');role.textContent=sign.role||'—';
- const td=document.createElement('td');const img=document.createElement('img');img.className='sig-preview';img.alt='توقيع '+sign.name;img.src=sign.image;td.append(img);
- tr.append(n,name,role,td);body.append(tr)})
-}
-async function refreshCloud(){if(!sharedToken){alert('أنشئ رابط الاجتماع أو افتحه من الأرشيف المشترك أولًا');return}
- try{const m=await cloudRpc('alimr_open_read',{p_token:sharedToken});if(!m)throw Error('المحضر غير موجود');renderSignaturesInEditor(m.signatures||[]);setCloudStatus('عدد الأعضاء الموقعين: '+(m.signatures||[]).length+' — '+(m.closed?'تم إغلاق التوقيع وأرشفة المحضر':'التوقيع متاح')+' — آخر تحديث '+new Date().toLocaleTimeString('ar-SA'))}
- catch(e){setCloudStatus('تعذر تحديث التوقيعات: '+e.message)}
-}
-function renderCloudArchive(){const box=document.getElementById('cloudList');box.replaceChildren();const a=getCloudLinks();if(!a.length){box.textContent='لا توجد روابط محفوظة على هذا الجهاز.';return}const title=document.createElement('h3');title.textContent='روابط المحاضر التي أنشأتها من هذا الجهاز';box.append(title);a.forEach(x=>{const row=document.createElement('div');row.className='archive-item';const name=document.createElement('span');name.textContent=x.title;const b=document.createElement('button');b.textContent='فتح المحضر وتحديث توقيعاته';b.onclick=async()=>{sharedToken=x.token;document.getElementById('cloudLink').value=cloudLink(x.token);try{const m=await cloudRpc('alimr_open_read',{p_token:x.token});if(!m)throw Error('غير موجود');setMeeting({values:m.content.values,recommendations:m.content.recommendations,signatures:[]});show('editor');await refreshCloud()}catch(e){alert(e.message)}};row.append(name,b);box.append(row)})}
-
-/* عرض المحضر كاملاً للعضو قبل التوقيع، دون السماح بتحرير النسخة المشتركة */
-function renderSignerPreview(meeting){
- const host=document.getElementById('signerPreview');host.replaceChildren();
- const content=meeting.content||{};
- const clone=document.getElementById('editor').cloneNode(true);
- clone.removeAttribute('id');clone.removeAttribute('inert');clone.hidden=false;clone.classList.add('shared-preview');
- const recBody=clone.querySelector('#recommendations');const recCount=Number(content.recommendations||5);
- if(recBody&&Number.isSafeInteger(recCount)&&recCount>=1&&recCount<=500){recBody.replaceChildren();for(let j=0;j<recCount;j++){const row=document.createElement('tr');const num=document.createElement('td');num.className='num';num.textContent=j+1;row.append(num);for(let k=0;k<4;k++){const cell=document.createElement('td');cell.append(document.createElement('textarea'));row.append(cell)}recBody.append(row)}}
- clone.querySelectorAll('.actions,.status,.logo-label,.note,button').forEach(el=>el.remove());
- 
- const clonedFields=[...clone.querySelectorAll('input:not([type=file]),textarea')];
- clonedFields.forEach((el,i)=>{
-   const replacement=document.createElement('span');replacement.className='preview-value';
-   replacement.textContent=String((content.values||[])[i]||'—');
-   el.replaceWith(replacement);
- });
- clone.querySelectorAll('[id]').forEach(el=>el.removeAttribute('id'));
- const logo=clone.querySelector('.logo');if(logo){if(content.logo){logo.decoding='async';logo.src=content.logo;}else logo.removeAttribute('src')}
- // أنشئ صفًا لكل عضو وقّع بالفعل، دون سقف عددي.
- const tables=clone.querySelectorAll('table');
- if(tables.length>=3){const body=tables[2].querySelector('tbody');body.replaceChildren();
- (meeting.signatures||[]).forEach((sig,i)=>{const tr=document.createElement('tr');
- [String(i+1),sig.name,sig.role||'—'].forEach(v=>{const td=document.createElement('td');td.textContent=v;tr.append(td)});
- const td=document.createElement('td');const img=document.createElement('img');img.className='sig-preview';img.alt='توقيع العضو';img.loading='lazy';img.decoding='async';img.src=sig.image;td.append(img);tr.append(td);body.append(tr)})}
- host.append(clone);
-}
-
-function makeText(tag,value,cls){const el=document.createElement(tag);el.textContent=value;if(cls)el.className=cls;return el}
-let signerName='',signerRole='',signerLoading=false;
-async function showSigner(token){
- if(signerLoading)return;signerLoading=true;const refresh=document.getElementById('signerRefresh');refresh.disabled=true;
- signerMode=true;for(const node of [document.getElementById('cloudPanel'),document.querySelector('.nav'),document.getElementById('editor'),document.getElementById('archive')]){node.hidden=true;node.inert=true}document.getElementById('signerView').hidden=false;
- const info=document.getElementById('signerInfo'),members=document.getElementById('signerMembers');info.textContent='جارٍ تحميل المحضر...';members.replaceChildren();
- try{if(!token)throw Error('الرابط غير مكتمل. اطلب رابط المحضر الصحيح.');const m=await cloudRpc('alimr_open_read',{p_token:token});if(!m)throw Error('الرابط غير صالح أو المحضر غير موجود');
- info.replaceChildren(makeText('h2',m.content.title||'محضر اجتماع'),makeText('p','اطلع على المحضر كاملًا ثم أدخل اسمك ووقّع. لا يثبت الرابط هوية الموقّع.'));
- renderSignerPreview(m);
- const form=document.createElement('div');form.className='cloud-panel';
- if(m.closed){form.append(makeText('p','تم إغلاق التوقيع وأرشفة المحضر.'))}
- else{
- const nameLabel=makeText('label','اسم العضو الثلاثي');const name=document.createElement('input');name.placeholder='اكتب اسمك الثلاثي';name.maxLength=120;
- const roleLabel=makeText('label','الوصف الوظيفي (اختياري)');const role=document.createElement('input');role.placeholder='مثال: عضو اللجنة';role.maxLength=120;
- const sign=document.createElement('button');sign.type='button';sign.textContent='✍ تسجيل الاسم والتوقيع';sign.onclick=()=>{signerName=name.value.trim().replace(/\s+/g,' ');signerRole=role.value.trim();if(signerName.length<5){alert('يرجى إدخال الاسم الثلاثي');return}if(!confirm('أقر بأنني صاحب الاسم المدخل وأنني أوقّع باسمي. لا توجد آلية للتحقق من الهوية.'))return;openSignerCanvas()};
- form.append(nameLabel,name,roleLabel,role,sign);
- }
- members.append(form,makeText('h2','الأعضاء الموقعون ('+(m.signatures||[]).length+')'));
- (m.signatures||[]).forEach((sig,i)=>{const row=document.createElement('div');row.className='signer-row';row.append(makeText('strong',(i+1)+' — '+sig.name+' — '+(sig.role||'عضو')),makeText('p','تم التوقيع: '+new Date(sig.signed_at).toLocaleString('ar-SA')));members.append(row)})
- }catch(e){info.textContent='تعذر فتح المحضر: '+e.message;const retry=makeText('button','إعادة المحاولة');retry.type='button';retry.onclick=()=>showSigner(token);info.append(retry)}finally{signerLoading=false;refresh.disabled=false}
-}
-function openSignerCanvas(){modal.hidden=false;document.getElementById('signatureTitle').textContent='توقيع: '+signerName;canvas.width=900;canvas.height=330;ctx.lineWidth=7;ctx.strokeStyle='#003399';ctx.lineCap='round';ctx.lineJoin='round';hasInk=false;ctx.clearRect(0,0,canvas.width,canvas.height)}
-const oldConfirm=document.getElementById('confirmSignature').onclick;
-document.getElementById('confirmSignature').onclick=async()=>{
- if(!signerMode){oldConfirm();return}if(!hasInk){alert('يرجى التوقيع أولًا');return}
- const btn=document.getElementById('confirmSignature');btn.disabled=true;
- try{const token=new URLSearchParams(location.search).get('meeting');const data=canvas.toDataURL('image/png');await cloudRpc('alimr_open_sign',{p_token:token,p_name:signerName,p_role:signerRole,p_image:data});modal.hidden=true;alert('تم حفظ اسمك وتوقيعك في المحضر المشترك');await showSigner(token)}
- catch(e){alert('لم يتم حفظ التوقيع: '+e.message)}finally{btn.disabled=false}
-};
-document.getElementById('cloudCreate').onclick=createShared;
-document.getElementById('cloudRefresh').onclick=refreshCloud;
-document.getElementById('cloudArchive').onclick=renderCloudArchive;
-document.getElementById('copyCloudLink').onclick=async()=>{const v=document.getElementById('cloudLink').value;if(!v){alert('أنشئ الرابط أولًا');return}try{await navigator.clipboard.writeText(v);alert('تم نسخ الرابط')}catch{prompt('انسخ الرابط:',v)}};
-document.getElementById('signerRefresh').onclick=()=>showSigner(new URLSearchParams(location.search).get('meeting'));
-
-// إغلاق التوقيع يدويًا؛ العدد مفتوح ولا يمكن معرفة متى انتهى الجميع تلقائيًا.
-async function showFinalArchive(){
- const box=document.getElementById('finalArchiveList');box.replaceChildren();box.append(makeText('h2','الأرشيف النهائي السحابي'));
- try{const entries=await cloudRpc('alimr_open_archive_list',{p_password:'134679'});
- if(!entries.length){box.append(makeText('p','لا توجد محاضر مغلقة بعد.'));return}
- entries.forEach(item=>{const row=document.createElement('div');row.className='archive-item';row.append(makeText('span',item.title+' — '+item.signed_count+' توقيع — '+new Date(item.archived_at).toLocaleString('ar-SA')));
- const btn=document.createElement('button');btn.textContent='فتح المحضر النهائي / طباعة';btn.onclick=async()=>{try{const m=await cloudRpc('alimr_open_archive_read',{p_password:'134679',p_token:item.token});renderSignerPreview(m);document.getElementById('cloudPanel').hidden=true;document.querySelector('.nav').hidden=true;document.getElementById('editor').hidden=true;document.getElementById('archive').hidden=true;document.getElementById('signerView').hidden=false;document.getElementById('signerInfo').textContent='نسخة نهائية مؤرشفة — '+item.title;const members=document.getElementById('signerMembers');members.replaceChildren();const print=document.createElement('button');print.textContent='طباعة / حفظ PDF';print.onclick=()=>window.print();const back=document.createElement('button');back.textContent='العودة للأرشيف';back.onclick=()=>{document.getElementById('signerView').hidden=true;document.getElementById('cloudPanel').hidden=false;document.querySelector('.nav').hidden=false;show('editor');showFinalArchive()};members.append(print,back);window.scrollTo(0,0)}catch(e){alert(e.message)}};row.append(btn);box.append(row)})
- }catch(e){box.append(makeText('p','تعذر تحميل الأرشيف: '+e.message))}
-}
-async function closeShared(){if(!sharedToken){alert('اختر المحضر المشترك أولًا');return}if(!confirm('إغلاق التوقيع نهائيًا ونقل المحضر إلى الأرشيف النهائي؟ لن يتمكن أعضاء جدد من التوقيع.'))return;
- try{await cloudRpc('alimr_open_close',{p_token:sharedToken,p_password:'134679'});await refreshCloud();await showFinalArchive();alert('تم إغلاق التوقيع وأرشفة المحضر')}
- catch(e){alert('تعذر الإغلاق: '+e.message)}
-}
-const closeButton=document.createElement('button');closeButton.type='button';closeButton.textContent='إغلاق التوقيع وأرشفة المحضر';closeButton.onclick=closeShared;document.querySelector('#cloudPanel .actions').append(closeButton);
-document.getElementById('finalArchiveButton').onclick=showFinalArchive;
-const incoming=new URLSearchParams(location.search);if(incoming.has('meeting')){document.getElementById('signerView').hidden=false;document.getElementById('signerInfo').textContent='جارٍ تحميل المحضر…';setTimeout(()=>showSigner(incoming.get('meeting')),0);}
-document.getElementById('goCloudPanel').onclick=()=>document.getElementById('cloudPanel').scrollIntoView({block:'start',behavior:'smooth'});
-</script>
-<script id="alimr-print-layout">
-(function(){
- function cleanup(){document.getElementById('alimrPrintDocument')?.remove();document.body.classList.remove('alimr-print-ready')}
- function setup(){
-  cleanup();
-  const signer=document.getElementById('signerView'),editor=document.getElementById('editor');
-  const source=signer&&!signer.hidden?signer.querySelector('.shared-preview'):editor&&!editor.hidden?editor:null;
-  if(!source)return;
-  const clone=source.cloneNode(true);clone.removeAttribute('id');clone.removeAttribute('inert');clone.hidden=false;
-  const orig=[...source.querySelectorAll('input:not([type=file]),textarea')],copied=[...clone.querySelectorAll('input:not([type=file]),textarea')];
-  copied.forEach((node,i)=>{const value=document.createElement('span');value.className='print-value';const raw=String(orig[i]?.value??node.value??'');value.textContent=node.type==='datetime-local'?raw.replace('T',' '):raw;node.replaceWith(value)});
-  clone.querySelectorAll('.actions,.note,.status,.logo-label,button,.upload').forEach(node=>node.remove());
-  clone.querySelectorAll('[id]').forEach(node=>node.removeAttribute('id'));
-  const print=document.createElement('div');print.id='alimrPrintDocument';print.className='alimr-print-document';print.append(clone);document.body.append(print);document.body.classList.add('alimr-print-ready');
- }
- window.addEventListener('beforeprint',setup);window.addEventListener('afterprint',cleanup);
-})();
-</script><script id="alimr-cloud-edit-v2">
-(()=>{
-if(incoming.has('meeting'))return;
-let editingToken='', adminPassword='';
-const $=id=>document.getElementById(id);
-function password(){if(!adminPassword)adminPassword=prompt('أدخل كلمة مرور الإدارة')||'';if(!adminPassword)throw Error('لم تُدخل كلمة المرور');return adminPassword;}
-const save=document.createElement('button');save.type='button';save.textContent='حفظ تعديل المحضر السحابي';save.hidden=true;$('saveMeeting').after(save);
-function reset(){editingToken='';sharedToken='';save.hidden=true;$('cloudLink').value='';$('cloudCreate').disabled=false;$('members').replaceChildren();}
-async function list(){const box=$('cloudList');box.textContent='جارٍ تحميل جميع المحاضر...';try{const entries=await cloudRpc('alimr_admin_meetings_list',{p_password:password()});box.replaceChildren();if(!entries.length){box.textContent='لا توجد محاضر سحابية';return;}for(const item of entries){const row=makeText('div','','archive-item');row.append(makeText('strong',item.title+' — '+new Date(item.created_at).toLocaleString('ar-SA')+' — '+item.signed_count+' توقيع — '+(item.closed_at?'مغلق':'مفتوح')));const b=makeText('button',item.closed_at?'فتح المحضر':'فتح / تعديل');b.type='button';b.onclick=async()=>{try{const m=await cloudRpc('alimr_open_read',{p_token:item.token});if(!m?.content)throw Error('المحضر غير موجود');reset();setMeeting({values:m.content.values,recommendations:m.content.recommendations,logo:m.content.logo,signatures:[]});if(!m.content.logo)$('logo').removeAttribute('src');sharedToken=item.token;editingToken=item.closed_at?'':item.token;save.hidden=!editingToken;$('cloudCreate').disabled=true;$('cloudLink').value=cloudLink(item.token);renderSignaturesInEditor(m.signatures||[]);show('editor');$('currentStatus').textContent=item.closed_at?'محضر مغلق':'تحرير المحضر السحابي — احفظ التعديل بالزر المخصص';}catch(e){alert(e.message)}};row.append(b);box.append(row);}}catch(e){adminPassword='';box.textContent='تعذر تحميل المحاضر: '+e.message;}}
-save.onclick=async()=>{if(!editingToken)return;if(!confirm('حفظ التعديلات على نفس الرابط مع إبقاء التوقيعات السابقة؟ التوقيعات السابقة لا تثبت الموافقة على النص المعدل.'))return;save.disabled=true;try{const m=getMeeting();await cloudRpc('alimr_admin_meeting_update',{p_password:password(),p_token:editingToken,p_content:{values:m.values,recommendations:m.recommendations,logo:m.logo,title:m.values[0]||'محضر اجتماع'}});await refreshCloud();$('currentStatus').textContent='تم حفظ التعديل السحابي';}catch(e){adminPassword='';alert(e.message)}finally{save.disabled=false;}};
-$('cloudArchive').onclick=list;$('cloudArchive').textContent='جميع المحاضر السحابية';$('showArchive').onclick=()=>{show('archive');$('cloudPanel').hidden=false;list();$('cloudPanel').scrollIntoView({block:'start'});};
-for(const id of ['newMeeting','archiveNew'])$(id).onclick=()=>{if(!confirm('إنشاء محضر جديد؟ تأكد من حفظ التعديلات.'))return;reset();setMeeting({values:[],recommendations:5,signatures:[]});$('logo').removeAttribute('src');show('editor');};
-})();
 </script></body></html>
-
